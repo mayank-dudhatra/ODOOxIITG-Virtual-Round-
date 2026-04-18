@@ -73,3 +73,9 @@
 {"level":"info","message":"User connected: JY3xxunVtqnoefB9AAAV","service":"expense-management-api","timestamp":"2025-12-15T16:45:37.019Z"}
 {"level":"info","message":"User undefined joined company 68e0fb90cd6940075442bfef","service":"expense-management-api","timestamp":"2025-12-15T16:45:37.021Z"}
 {"level":"info","message":"User undefined disconnected from company 68e0fb90cd6940075442bfef","service":"expense-management-api","timestamp":"2025-12-15T16:45:54.394Z"}
+{"level":"info","message":"Real-time service initialized","service":"expense-management-api","timestamp":"2026-04-11T08:39:36.859Z"}
+{"level":"info","message":"Real-time service initialized","service":"expense-management-api","timestamp":"2026-04-11T08:57:40.629Z"}
+{"level":"info","message":"Real-time service initialized","service":"expense-management-api","timestamp":"2026-04-18T17:57:32.993Z"}
+{"level":"info","message":"User connected: Pm6L5Ct81DcnZonAAAAB","service":"expense-management-api","timestamp":"2026-04-18T17:58:51.741Z"}
+{"level":"info","message":"User undefined joined company 69e3c632eef97463ffceaa9f","service":"expense-management-api","timestamp":"2026-04-18T17:58:51.742Z"}
+{"level":"info","message":"User undefined disconnected from company 69e3c632eef97463ffceaa9f","service":"expense-management-api","timestamp":"2026-04-18T18:00:16.512Z"}
